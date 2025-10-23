@@ -78,5 +78,3 @@ where continent is not null
 order by 1,2
 
 
-Select*
-From PortfolioProject..CovidVaccinations
